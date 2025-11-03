@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Availabe Course</title>
+    <script type="text/javascript" src="coursescript.js"></script>
+    <Style>
+        table{
+            border-color:black;
+            border: solid;
+            color: black;
+            background-color: aqua;
+            align-items: center;
+            margin-left: 20%;
+        }
+        th{
+            color: brown;
+            background-color: burlywood;
+            border-color: black;
+            padding: 10px;
+           border: solid;
+        }
+        body{
+            text-align: center;
+            
+        }
+        td{
+            border
+        }
+    </Style>
+</head>
+<body>
+    <h2>AVAILABLE COURSES!</h2><br>
+    <table border="1">
+        <tr>
+            <th>COURSE ID</th>
+            <th width="270px">COURSE NAME</th>
+            <th width="200px">TRAINER</th>
+            <th>COURSE DURATION</th>
+        </tr>
+        <tbody align="center" id="courselist">
+
+        </tbody>
+    </table>
+    <script type="text/javascript">
+        window.onload= function(){
+            showcources();
+        };
+    </script>
+</body>
+</html>

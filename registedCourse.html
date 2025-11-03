@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Endrolled Student Details </title>
+    <script type="text/javascript" src="endrollscript.js"></script>
+    <Style>
+        table{
+            border-color:black;
+            border: solid;
+            color: black;
+            background-color: aqua;
+            align-items: center;
+            margin-left: 20%;
+        }
+        th{
+            color: brown;
+            background-color: burlywood;
+            border-color: black;
+            padding: 10px;
+           border: solid;
+        }
+        body{
+            text-align: center;
+            
+        }
+        td{
+            border
+        }
+    </Style>
+</head>
+<body>
+    <h2>ENROLLED STUDENT LIST!</h2><br>
+    <table align="CENTER" border="1">
+        <tr>
+            <th width="50px">ID</th>
+            <th width="100px"> NAME</th>
+            <th width="250px">EMAIL</th>
+            <th width="250px">COURSE NAME</th>
+        </tr>
+        <tbody align="center" id="endrolllist">
+
+        </tbody>
+    </table>
+    <script type="text/javascript">
+        window.onload= function(){
+            showenroll();
+        };
+    </script>
+</body>
+</html>

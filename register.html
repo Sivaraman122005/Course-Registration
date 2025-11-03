@@ -1,0 +1,67 @@
+<html>
+<head>
+<title>Register Course</title>
+<style>
+    body{
+       background-color: antiquewhite;
+       text-align: center;
+       margin-top: 10%;
+       font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
+    form{
+        margin: auto;
+        padding: 40px;
+        border-color: black;
+        border-radius: 10px;
+        border-width: 100px;
+        border:solid;
+        width: 400px;
+        height: 190px;
+    }
+    input,label{
+        display: inline-block;
+        margin: 10px;
+    }
+    button{
+        background-color:  #4CAF50;
+        border-radius: 10px;
+        color: azure;
+        border-color: black;
+        padding: 10px;
+        width: 30%;
+        cursor: pointer;
+        font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
+    button:hover{
+            background-color: #3b7f3d;
+            cursor: pointer;
+        }
+</style>
+    
+
+</head>
+
+<body>
+    <h2 style="color: rgb(174, 110, 30);">REGISTER YOUR COURSE HERE!</h2><br>
+    <form action="http://localhost:8080/course/register" method="post">
+        <label for="name">Enter Your Name:</label>
+        <input type="text" id="name" name="Name" placeholder="Sivaraman" required><br><br>
+
+        <label for="email">Enter Your Email:</label>
+        <input type="email" id="email" name="Email"  placeholder="sivaraman@gmail.com" required><br><br>
+
+        <label for="course">Select Your Course:</label>
+        <select name="CourseName" id="course">
+            <option value="Java Programming">Java Programming</option>
+            <option value="Python Programming">Python Programming</option>
+            <option value="C++ Programming">C++ Programming</option>
+        </select>
+        <br><br>
+        <button type="submit">Submit</button>
+        <br>
+    </form>
+
+    
+    
+</body>
+</html>
